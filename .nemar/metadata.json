@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Szabo-2026-neurons-10.1038/s41467-026-71502-z",
-  "description": "Intraoperative local field potential (LFP) recordings from the subthalamic nucleus of 13 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were made with microelectrodes during a stop-signal reaction time task, which probes action cancellation and response inhibition. This derivative release provides the authors' filtered 250 Hz continuous LFP, repackaged in BIDS with task events.",
-  "methods_description": "Intraoperative microelectrode LFP was recorded from the STN while patients performed a stop-signal task. The authors' EEGLAB files at 250 Hz, high-pass filtered at 0.5 Hz, were converted to BrainVision float32 µV with unchanged values. Annotations were written to events.tsv.",
+  "description": "Intraoperative local field potential recordings from the subthalamic nucleus (STN) of 13 patients with Parkinson's disease undergoing deep brain stimulation surgery. Signals were recorded with microelectrodes during a stop-signal reaction time task. This derivative release provides the authors' filtered 250 Hz continuous LFP (0.5 Hz high-pass version) repackaged in BIDS-iEEG format with event annotations.",
+  "methods_description": "Intraoperative microelectrode recordings from the STN were made while patients performed a stop-signal reaction time task. Continuous LFP was released as filtered 250 Hz EEGLAB files and repackaged here as BrainVision float32 files, with EEGLAB annotations converted to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,13 +14,21 @@
     "Tamás Laszlovszky": {},
     "László Halász": {},
     "Gabriella Miklós": {},
-    "Bálint Király": {},
+    "Bálint Király": {
+      "orcid": "0000-0001-8483-8780"
+    },
     "György Perczel": {},
     "Virág Bokodi": {},
     "László Entz": {},
-    "István Ulbert": {},
-    "Gertrúd Tamás": {},
-    "Dániel Fabó": {},
+    "István Ulbert": {
+      "orcid": "0000-0001-9941-9159"
+    },
+    "Gertrúd Tamás": {
+      "orcid": "0000-0001-8054-3678"
+    },
+    "Dániel Fabó": {
+      "orcid": "0000-0001-5141-5351"
+    },
     "Loránd Erőss": {},
     "Balázs Hangya": {
       "orcid": "0000-0003-2709-7407"
@@ -48,6 +56,9 @@
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -87,8 +98,7 @@
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "2d1609d95b6c4b0a0ab60623414ee31ab688e2647e8ff26decd0715c393192f7"
+  "source_hash": "abe6af402f779b96f2b07083421c7999904ea122dd629454f184fc239921d267"
 }
